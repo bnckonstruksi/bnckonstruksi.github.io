@@ -295,7 +295,7 @@
           </div>
 
           <!-- Grid Foto Proyek -->
-          <!-- CATATAN UNTUK PENGELOLA: Nanti ganti blok <div class="h-52 ..."> dengan <img src="nama-foto.jpg" class="w-full h-52 object-cover" alt="..."> -->
+          <!-- CATATAN: Nanti ganti blok <div class="h-52 ..."> dengan <img src="nama-foto.jpg" class="w-full h-52 object-cover" alt="..."> -->
           <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             
             <!-- Proyek 1 -->
@@ -420,7 +420,7 @@
       </div>
     </section>
 
-    <!-- ==================== PAGE 5: KONTAK ==================== -->
+    <!-- ==================== PAGE 5: KONTAK (HUBUNGI KAMI) ==================== -->
     <section id="page-kontak" class="page-section">
       <div class="max-w-5xl mx-auto px-4 py-14">
         <div class="text-center mb-10">
@@ -437,10 +437,16 @@
               <p class="text-sm text-slate-600">Konstruksi & Perencanaan</p>
             </div>
             <div>
-              <h3 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1">WhatsApp / Telepon</h3>
+              <h3 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1">WhatsApp</h3>
               <a href="https://wa.me/628158923439" target="_blank" class="text-sm font-semibold text-amber-600 hover:underline">
                 0815-8923-439 (Klik untuk Chat)
               </a>
+            </div>
+            <div>
+              <h3 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1">Telepon Kantor</h3>
+              <p class="text-sm font-medium text-slate-800">
+                (022) 3050 3439
+              </p>
             </div>
             <div>
               <h3 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1">Email</h3>
@@ -502,7 +508,7 @@
       </div>
       <div class="text-xs space-y-1">
         <p class="text-slate-300 font-medium">Jalan Cijambe 18, Ruko Nomor 6, Ujung Berung, Kota Bandung</p>
-        <p>Telp. Kantor: (022) 3050-3439 | WhatsApp: 0815-8923-439 | Email: binuscipta@gmail.com</p>
+        <p>Telp. Kantor: (022) 3050 3439 | WhatsApp: 0815-8923-439 | Email: binuscipta@gmail.com</p>
       </div>
       <div class="md:text-right text-xs text-slate-500">
         &copy; 2026 Bina Nusantara Cipta. Hak Cipta Dilindungi.
@@ -538,7 +544,6 @@
     }
 
     function filterGallery(category, btnElement) {
-      // Ubah warna tombol filter aktif
       document.querySelectorAll('.filter-btn').forEach(btn => {
         btn.classList.remove('bg-slate-900', 'text-white');
         btn.classList.add('bg-slate-200', 'text-slate-700');
@@ -546,7 +551,6 @@
       btnElement.classList.remove('bg-slate-200', 'text-slate-700');
       btnElement.classList.add('bg-slate-900', 'text-white');
 
-      // Tampilkan atau sembunyikan kartu proyek
       document.querySelectorAll('.gallery-item').forEach(item => {
         if (category === 'all' || item.getAttribute('data-category') === category) {
           item.style.display = 'block';

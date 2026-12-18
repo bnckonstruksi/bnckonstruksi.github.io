@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bina Nusantara Cipta | Konstruksi, Perencanaan & Interior</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .page-section { display: none; }
+    .page-section.active { display: block; animation: fadeIn 0.3s ease-in-out; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
+
+  <!-- NAVBAR -->
+  <header class="bg-slate-900 text-white sticky top-0 z-50 shadow-md">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+      <button onclick="showPage('home')" class="text-left focus:outline-none">
+        <span class="text-lg md:text-xl font-bold tracking-wide text-white">BINA NUSANTARA <span class="text-amber-500">CIPTA</span></span>
+        <p class="text-[11px] text-slate-400 uppercase tracking-wider">Konstruksi • Perencanaan • Interior</p>
+      </button>
+
+      <!-- Menu Desktop -->
+      <nav class="hidden md:flex space-x-6 text-sm font-medium items-center">
+        <button onclick="showPage('home')" class="nav-link text-amber-400 hover:text-amber-400 transition" data-page="home">Beranda</button>
+        <button onclick="showPage('industri')" class="nav-link text-slate-200 hover:text-amber-400 transition" data-page="industri">Konstruksi Pabrik</button>
+        <button onclick="showPage('komersial')" class="nav-link text-slate-200 hover:text-amber-400 transition" data-page="komersial">Komersial & Hunian</button>
+        <button onclick="showPage('portofolio')" class="nav-link text-slate-200 hover:text-amber-400 transition" data-page="portofolio">Galeri & Klien</button>
+        <button onclick="showPage('kontak')" class="bg-amber-500 hover:bg-amber-600 text-slate-900 font-semibold px-4 py-2 rounded-lg transition">Hubungi Kami</button>
+      </nav>
+
+      <!-- Tombol Menu HP -->
+      <button onclick="toggleMobileMenu()" class="md:hidden text-slate-200 focus:outline-none border border-slate-700 px-3 py-1.5 rounded text-sm">
+        Menu
+      </button>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div id="mobile-menu" class="hidden md:hidden bg-slate-800 px-4 pb-4 space-y-2 text-sm">
+      <button onclick="showPage('home'); toggleMobileMenu()" class="block w-full text-left py-2 border-b border-slate-700">Beranda</button>
+      <button onclick="showPage('industri'); toggleMobileMenu()" class="block w-full text-left py-2 border-b border-slate-700">Konstruksi Pabrik & Gudang</button>
+      <button onclick="showPage('komersial'); toggleMobileMenu()" class="block w-full text-left py-2 border-b border-slate-700">Komersial & Hunian</button>
+      <button onclick="showPage('portofolio'); toggleMobileMenu()" class="block w-full text-left py-2 border-b border-slate-700">Galeri Proyek & Klien</button>
+      <button onclick="showPage('kontak'); toggleMobileMenu()" class="block w-full text-left py-2 text-amber-400 font-semibold">Hubungi Kami</button>
+    </div>
+  </header>
+
+  <!-- KONTEN UTAMA -->
+  <main class="flex-grow">
+
+    <!-- ==================== PAGE 1: BERANDA ==================== -->
+    <section id="page-home" class="page-section active">
+      <!-- Hero Section -->
+      <div class="bg-slate-900 text-white py-16 md:py-24 px-4 border-b-4 border-amber-500">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <span class="inline-block bg-amber-500/20 text-amber-400 text-xs font-semibold px-3 py-1 rounded-full mb-4 uppercase tracking-wider">
+              Mitra Konstruksi & Perencanaan — Bandung & Sekitarnya
+            </span>
+            <h1 class="text-3xl md:text-5xl font-bold leading-tight mb-5">
+              Spesialis Konstruksi Baja & Interior Pabrik yang Kokoh dan Presisi.
+            </h1>
+            <p class="text-slate-300 text-base md:text-lg mb-8 leading-relaxed">
+              Bina Nusantara Cipta berpengalaman dalam perencanaan dan pengerjaan struktur baja WF untuk platform mesin industri, kanopi gudang/pabrik, hingga renovasi interior pabrik, komersial, dan hunian.
+            </p>
+            <div class="flex flex-wrap gap-4">
+              <button onclick="showPage('kontak')" class="bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold px-6 py-3 rounded-lg transition">
+                Konsultasi & Penawaran
+              </button>
+              <button onclick="showPage('portofolio')" class="border border-slate-500 hover:border-white text-white px-6 py-3 rounded-lg transition">
+                Lihat Galeri & Klien
+              </button>
+            </div>
+          </div>
+
+          <!-- Kartu Highlight -->
+          <div class="bg-slate-800 p-6 md:p-8 rounded-2xl border border-slate-700 shadow-xl">
+            <h3 class="text-amber-400 font-semibold text-sm uppercase tracking-wider mb-4">Keahlian Inti Kami</h3>
+            <ul class="space-y-4 text-sm md:text-base">
+              <li class="flex items-start gap-3">
+                <span class="text-amber-500 font-bold">✓</span>
+                <span><strong>Platform Mesin Industri (Baja WF):</strong> Konstruksi dudukan mesin Silo, Feeder, dan Mixer yang presisi dan aman.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-amber-500 font-bold">✓</span>
+                <span><strong>Kanopi Gudang & Pabrik:</strong> Berpengalaman luas di pabrik biji plastik dan industri <em>waterproofing</em>.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-amber-500 font-bold">✓</span>
+                <span><strong>Renovasi & Interior Pabrik:</strong> Perbaikan gudang maupun penataan kantor operasional pabrik.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-amber-500 font-bold">✓</span>
+                <span><strong>Komersial & Hunian:</strong> Rumah tinggal, <em>cluster</em>, interior apartemen, hingga salon di dalam <em>mall</em>.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Strip Daftar Klien (Trust Banner) -->
+      <div class="bg-white border-b border-slate-200 py-10 px-4">
+        <div class="max-w-6xl mx-auto">
+          <p class="text-center text-xs font-bold text-slate-400 uppercase tracking-widest mb-6">Dipercaya Oleh Perusahaan & Mitra Industri</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 flex items-center justify-center text-center shadow-sm">
+              <span class="font-bold text-slate-800 text-sm tracking-wide">PT. INTERA LESTARI POLIMER</span>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 flex items-center justify-center text-center shadow-sm">
+              <span class="font-bold text-slate-800 text-sm tracking-wide">PT. INTER ANEKA LESTARI KIMIA <span class="block text-xs text-amber-600 font-semibold">(AQUAPROOF)</span></span>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 flex items-center justify-center text-center shadow-sm">
+              <span class="font-bold text-slate-800 text-sm tracking-wide">PT. ADHI CAKRA UTAMA MULIA</span>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 flex items-center justify-center text-center shadow-sm">
+              <span class="font-bold text-slate-800 text-sm tracking-wide">PT. MULIA NAGA LESTARI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pilihan Kategori Landing Page -->
+      <div class="max-w-6xl mx-auto px-4 py-16">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-3">Bidang Layanan Utama Kami</h2>
+          <p class="text-slate-600">Pilih kategori layanan di bawah ini untuk melihat detail pengalaman dan cakupan pekerjaan kami.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-200 hover:shadow-md transition flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 bg-slate-900 text-amber-400 rounded-xl flex items-center justify-center font-bold text-xl mb-5">01</div>
+              <h3 class="text-xl font-bold mb-3">Konstruksi & Interior Pabrik (B2B)</h3>
+              <p class="text-slate-600 mb-6 text-sm leading-relaxed">
+                Layanan utama kami untuk sektor manufaktur dan pergudangan: pembuatan struktur baja WF untuk mesin produksi, pemasangan kanopi pabrik, serta renovasi kantor & gudang.
+              </p>
+            </div>
+            <button onclick="showPage('industri')" class="text-amber-600 font-semibold hover:text-amber-700 inline-flex items-center gap-2 text-sm">
+              Buka Halaman Konstruksi Pabrik →
+            </button>
+          </div>
+
+          <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-200 hover:shadow-md transition flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 bg-amber-500 text-slate-900 rounded-xl flex items-center justify-center font-bold text-xl mb-5">02</div>
+              <h3 class="text-xl font-bold mb-3">Hunian, Apartemen & Area Komersial</h3>
+              <p class="text-slate-600 mb-6 text-sm leading-relaxed">
+                Rekam jejak kami di sektor residensial dan publik: pembangunan rumah tinggal, perumahan <em>cluster</em>, interior apartemen, serta pengerjaan interior salon di dalam <em>mall</em>.
+              </p>
+            </div>
+            <button onclick="showPage('komersial')" class="text-amber-600 font-semibold hover:text-amber-700 inline-flex items-center gap-2 text-sm">
+              Buka Halaman Komersial & Hunian →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 2: KONSTRUKSI PABRIK & INDUSTRI ==================== -->
+    <section id="page-industri" class="page-section">
+      <div class="bg-slate-800 text-white py-14 px-4">
+        <div class="max-w-6xl mx-auto">
+          <p class="text-amber-400 text-sm font-semibold uppercase tracking-wider mb-2">Bisnis Utama</p>
+          <h1 class="text-3xl md:text-4xl font-bold mb-3">Konstruksi & Interior Pabrik</h1>
+          <p class="text-slate-300 max-w-2xl">Solusi perencanaan dan pelaksanaan konstruksi industri yang mengutamakan kekuatan struktur, keselamatan kerja, dan kelancaran operasional pabrik Anda.</p>
+        </div>
+      </div>
+
+      <div class="max-w-6xl mx-auto px-4 py-14 space-y-12">
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+            <div class="h-40 bg-slate-900 rounded-lg mb-5 flex flex-col items-center justify-center text-amber-400 p-4 border-b-4 border-amber-500">
+              <svg class="w-12 h-12 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+              <span class="text-xs text-slate-300 uppercase tracking-wider">Struktur Baja WF</span>
+            </div>
+            <h3 class="text-lg font-bold mb-2">Platform Mesin Industri (Baja WF)</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Perencanaan dan fabrikasi struktur platform berbahan utama besi/baja WF (<em>Wide Flange</em>) untuk menopang beban mesin berat seperti <strong>mesin Silo, Feeder, dan Mixer</strong>.
+            </p>
+          </div>
+
+          <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+            <div class="h-40 bg-slate-900 rounded-lg mb-5 flex flex-col items-center justify-center text-amber-400 p-4 border-b-4 border-amber-500">
+              <svg class="w-12 h-12 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+              <span class="text-xs text-slate-300 uppercase tracking-wider">Kanopi Bentang Lebar</span>
+            </div>
+            <h3 class="text-lg font-bold mb-2">Kanopi Gudang & Area Pabrik</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Pembangunan kanopi untuk area bongkar muat maupun perluasan gudang. Memiliki pengalaman khusus melayani <strong>perusahaan biji plastik dan industri <em>waterproofing</em></strong>.
+            </p>
+          </div>
+
+          <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+            <div class="h-40 bg-slate-900 rounded-lg mb-5 flex flex-col items-center justify-center text-amber-400 p-4 border-b-4 border-amber-500">
+              <svg class="w-12 h-12 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z"/></svg>
+              <span class="text-xs text-slate-300 uppercase tracking-wider">Renovasi & Interior</span>
+            </div>
+            <h3 class="text-lg font-bold mb-2">Perbaikan & Interior Gudang/Kantor</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Layanan perbaikan berkala, renovasi struktur, hingga penataan interior untuk ruang kerja gudang dan kantor manajemen di lingkungan pabrik agar lebih rapi dan produktif.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-amber-50 border border-amber-200 rounded-2xl p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+          <div>
+            <h3 class="text-xl font-bold text-slate-900 mb-1">Membutuhkan Survei Lokasi Pabrik atau Gudang?</h3>
+            <p class="text-slate-600 text-sm">Tim perencanaan kami siap berdiskusi mengenai kebutuhan struktur baja maupun renovasi fasilitas industri Anda.</p>
+          </div>
+          <button onclick="showPage('kontak')" class="bg-slate-900 hover:bg-slate-800 text-white font-semibold px-6 py-3 rounded-lg whitespace-nowrap transition">
+            Jadwalkan Survei
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 3: KOMERSIAL & HUNIAN ==================== -->
+    <section id="page-komersial" class="page-section">
+      <div class="bg-slate-800 text-white py-14 px-4">
+        <div class="max-w-6xl mx-auto">
+          <p class="text-amber-400 text-sm font-semibold uppercase tracking-wider mb-2">Portofolio Sektor Lainnya</p>
+          <h1 class="text-3xl md:text-4xl font-bold mb-3">Proyek Komersial & Hunian</h1>
+          <p class="text-slate-300 max-w-2xl">Selain sektor industri, Bina Nusantara Cipta juga berpengalaman mewujudkan bangunan hunian serta interior ruang publik yang estetis dan fungsional.</p>
+        </div>
+      </div>
+
+      <div class="max-w-6xl mx-auto px-4 py-14">
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+            <div class="h-44 bg-slate-100 rounded-lg mb-5 flex flex-col items-center justify-center text-slate-600 p-4 border border-slate-200">
+              <svg class="w-12 h-12 text-amber-600 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+              <span class="text-xs font-semibold uppercase tracking-wider">Hunian & Cluster</span>
+            </div>
+            <h3 class="text-lg font-bold mb-2">Rumah Tinggal & Cluster</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Perencanaan dan pembangunan rumah tinggal pribadi maupun proyek perumahan sistem <em>cluster</em> dengan kualitas pengerjaan yang rapi dan tepat waktu.
+            </p>
+          </div>
+
+          <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+            <div class="h-44 bg-slate-100 rounded-lg mb-5 flex flex-col items-center justify-center text-slate-600 p-4 border border-slate-200">
+              <svg class="w-12 h-12 text-amber-600 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>
+              <span class="text-xs font-semibold uppercase tracking-wider">Interior Apartemen</span>
+            </div>
+            <h3 class="text-lg font-bold mb-2">Interior Apartemen</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Pengerjaan desain dan instalasi interior unit apartemen yang memaksimalkan tata ruang modern, nyaman, dan sesuai karakter pemiliknya.
+            </p>
+          </div>
+
+          <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+            <div class="h-44 bg-slate-100 rounded-lg mb-5 flex flex-col items-center justify-center text-slate-600 p-4 border border-slate-200">
+              <svg class="w-12 h-12 text-amber-600 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+              <span class="text-xs font-semibold uppercase tracking-wider">Public Area / Mall</span>
+            </div>
+            <h3 class="text-lg font-bold mb-2">Area Publik & Salon di Mall</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Pengalaman mengerjakan interior ruang usaha komersial di area publik, termasuk pengerjaan gerai salon kecantikan di dalam pusat perbelanjaan (<em>mall</em>).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 4: GALERI PROYEK & DAFTAR KLIEN ==================== -->
+    <section id="page-portofolio" class="page-section">
+      <div class="bg-slate-800 text-white py-14 px-4">
+        <div class="max-w-6xl mx-auto">
+          <p class="text-amber-400 text-sm font-semibold uppercase tracking-wider mb-2">Portofolio & Rekam Jejak</p>
+          <h1 class="text-3xl md:text-4xl font-bold mb-3">Galeri Proyek & Daftar Klien</h1>
+          <p class="text-slate-300 max-w-2xl">Cuplikan dokumentasi pekerjaan konstruksi baja, kanopi pabrik, renovasi gudang, hingga interior komersial dan hunian.</p>
+        </div>
+      </div>
+
+      <div class="max-w-6xl mx-auto px-4 py-14 space-y-16">
+        
+        <!-- Bagian Galeri Foto (Imitasi Sementara) -->
+        <div>
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+            <div>
+              <h2 class="text-2xl font-bold text-slate-900">Galeri Proyek</h2>
+              <p class="text-sm text-slate-500">*(Tampilan sementara / simulasi sebelum foto asli proyek diunggah)*</p>
+            </div>
+
+            <!-- Filter Kategori Galeri -->
+            <div class="flex flex-wrap gap-2">
+              <button onclick="filterGallery('all', this)" class="filter-btn bg-slate-900 text-white px-4 py-2 rounded-lg text-xs font-semibold transition">Semua</button>
+              <button onclick="filterGallery('industri', this)" class="filter-btn bg-slate-200 text-slate-700 hover:bg-slate-300 px-4 py-2 rounded-lg text-xs font-semibold transition">Industri & Pabrik</button>
+              <button onclick="filterGallery('komersial', this)" class="filter-btn bg-slate-200 text-slate-700 hover:bg-slate-300 px-4 py-2 rounded-lg text-xs font-semibold transition">Komersial & Hunian</button>
+            </div>
+          </div>
+
+          <!-- Grid Foto Proyek -->
+          <!-- CATATAN UNTUK PENGELOLA: Nanti ganti blok <div class="h-52 ..."> dengan <img src="nama-foto.jpg" class="w-full h-52 object-cover" alt="..."> -->
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <!-- Proyek 1 -->
+            <div class="gallery-item bg-white rounded-xl overflow-hidden border border-slate-200 shadow-sm" data-category="industri">
+              <div class="h-52 bg-gradient-to-br from-slate-800 to-slate-900 flex flex-col items-center justify-center p-6 text-center relative">
+                <span class="absolute top-3 left-3 bg-amber-500 text-slate-900 text-[10px] font-bold px-2.5 py-1 rounded uppercase">Industri • Baja WF</span>
+                <svg class="w-14 h-14 text-amber-400 mb-2 opacity-90" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"/></svg>
+                <span class="text-xs text-slate-300 font-medium">[Simulasi Foto: Platform Silo & Mixer]</span>
+              </div>
+              <div class="p-5">
+                <h3 class="font-bold text-slate-900 mb-1">Platform Baja WF Mesin Silo, Feeder & Mixer</h3>
+                <p class="text-xs text-slate-600">Fabrikasi struktur baja WF berat untuk dudukan mesin produksi pabrik.</p>
+              </div>
+            </div>
+
+            <!-- Proyek 2 -->
+            <div class="gallery-item bg-white rounded-xl overflow-hidden border border-slate-200 shadow-sm" data-category="industri">
+              <div class="h-52 bg-gradient-to-br from-slate-700 to-slate-900 flex flex-col items-center justify-center p-6 text-center relative">
+                <span class="absolute top-3 left-3 bg-amber-500 text-slate-900 text-[10px] font-bold px-2.5 py-1 rounded uppercase">Industri • Kanopi</span>
+                <svg class="w-14 h-14 text-amber-400 mb-2 opacity-90" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z"/></svg>
+                <span class="text-xs text-slate-300 font-medium">[Simulasi Foto: Kanopi Pabrik Biji Plastik]</span>
+              </div>
+              <div class="p-5">
+                <h3 class="font-bold text-slate-900 mb-1">Kanopi Gudang & Area Loading Pabrik</h3>
+                <p class="text-xs text-slate-600">Konstruksi atap kanopi bentang lebar untuk industri biji plastik & waterproofing.</p>
+              </div>
+            </div>
+
+            <!-- Proyek 3 -->
+            <div class="gallery-item bg-white rounded-xl overflow-hidden border border-slate-200 shadow-sm" data-category="industri">
+              <div class="h-52 bg-gradient-to-br from-slate-800 to-slate-950 flex flex-col items-center justify-center p-6 text-center relative">
+                <span class="absolute top-3 left-3 bg-amber-500 text-slate-900 text-[10px] font-bold px-2.5 py-1 rounded uppercase">Industri • Interior</span>
+                <svg class="w-14 h-14 text-amber-400 mb-2 opacity-90" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                <span class="text-xs text-slate-300 font-medium">[Simulasi Foto: Renovasi Kantor Pabrik]</span>
+              </div>
+              <div class="p-5">
+                <h3 class="font-bold text-slate-900 mb-1">Renovasi Gudang & Interior Kantor Pabrik</h3>
+                <p class="text-xs text-slate-600">Perbaikan bangunan gudang serta pembaruan ruang kerja dan kantor operasional pabrik.</p>
+              </div>
+            </div>
+
+            <!-- Proyek 4 -->
+            <div class="gallery-item bg-white rounded-xl overflow-hidden border border-slate-200 shadow-sm" data-category="komersial">
+              <div class="h-52 bg-gradient-to-br from-amber-600 to-amber-800 flex flex-col items-center justify-center p-6 text-center relative">
+                <span class="absolute top-3 left-3 bg-slate-900 text-white text-[10px] font-bold px-2.5 py-1 rounded uppercase">Komersial • Mall</span>
+                <svg class="w-14 h-14 text-white mb-2 opacity-90" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+                <span class="text-xs text-amber-100 font-medium">[Simulasi Foto: Interior Salon di Mall]</span>
+              </div>
+              <div class="p-5">
+                <h3 class="font-bold text-slate-900 mb-1">Interior Salon di Dalam Mall / Area Publik</h3>
+                <p class="text-xs text-slate-600">Pengerjaan fit-out interior komersial sesuai standar pengelola pusat perbelanjaan.</p>
+              </div>
+            </div>
+
+            <!-- Proyek 5 -->
+            <div class="gallery-item bg-white rounded-xl overflow-hidden border border-slate-200 shadow-sm" data-category="komersial">
+              <div class="h-52 bg-gradient-to-br from-stone-600 to-stone-800 flex flex-col items-center justify-center p-6 text-center relative">
+                <span class="absolute top-3 left-3 bg-slate-900 text-white text-[10px] font-bold px-2.5 py-1 rounded uppercase">Hunian • Apartemen</span>
+                <svg class="w-14 h-14 text-amber-300 mb-2 opacity-90" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>
+                <span class="text-xs text-stone-200 font-medium">[Simulasi Foto: Interior Apartemen]</span>
+              </div>
+              <div class="p-5">
+                <h3 class="font-bold text-slate-900 mb-1">Pekerjaan Interior Unit Apartemen</h3>
+                <p class="text-xs text-slate-600">Penataan interior fungsional dan modern untuk unit hunian apartemen.</p>
+              </div>
+            </div>
+
+            <!-- Proyek 6 -->
+            <div class="gallery-item bg-white rounded-xl overflow-hidden border border-slate-200 shadow-sm" data-category="komersial">
+              <div class="h-52 bg-gradient-to-br from-slate-600 to-slate-800 flex flex-col items-center justify-center p-6 text-center relative">
+                <span class="absolute top-3 left-3 bg-slate-900 text-white text-[10px] font-bold px-2.5 py-1 rounded uppercase">Hunian • Cluster</span>
+                <svg class="w-14 h-14 text-amber-400 mb-2 opacity-90" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+                <span class="text-xs text-slate-200 font-medium">[Simulasi Foto: Rumah Tinggal & Cluster]</span>
+              </div>
+              <div class="p-5">
+                <h3 class="font-bold text-slate-900 mb-1">Pembangunan Rumah Tinggal & Cluster</h3>
+                <p class="text-xs text-slate-600">Perencanaan dan konstruksi bangunan hunian dari struktur dasar hingga serah terima.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Bagian Daftar Klien -->
+        <div class="bg-white rounded-2xl p-8 md:p-10 border border-slate-200 shadow-sm">
+          <div class="text-center max-w-2xl mx-auto mb-8">
+            <h2 class="text-2xl font-bold text-slate-900 mb-2">Daftar Klien Kami</h2>
+            <p class="text-sm text-slate-600">Perusahaan-perusahaan yang telah mempercayakan pekerjaan konstruksi, kanopi, maupun renovasi kepada Bina Nusantara Cipta:</p>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="flex items-center gap-4 p-4 bg-slate-50 rounded-xl border border-slate-200">
+              <div class="w-10 h-10 bg-slate-900 text-amber-400 rounded-lg flex items-center justify-center font-bold shrink-0">1</div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-sm md:text-base">PT. INTERA LESTARI POLIMER</h4>
+                <p class="text-xs text-slate-500">Sektor Industri Polimer / Biji Plastik</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4 p-4 bg-slate-50 rounded-xl border border-slate-200">
+              <div class="w-10 h-10 bg-slate-900 text-amber-400 rounded-lg flex items-center justify-center font-bold shrink-0">2</div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-sm md:text-base">PT. INTER ANEKA LESTARI KIMIA (AQUAPROOF)</h4>
+                <p class="text-xs text-slate-500">Sektor Industri Kimia & Waterproofing</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4 p-4 bg-slate-50 rounded-xl border border-slate-200">
+              <div class="w-10 h-10 bg-slate-900 text-amber-400 rounded-lg flex items-center justify-center font-bold shrink-0">3</div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-sm md:text-base">PT. ADHI CAKRA UTAMA MULIA</h4>
+                <p class="text-xs text-slate-500">Mitra Perusahaan / Korporasi</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4 p-4 bg-slate-50 rounded-xl border border-slate-200">
+              <div class="w-10 h-10 bg-slate-900 text-amber-400 rounded-lg flex items-center justify-center font-bold shrink-0">4</div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-sm md:text-base">PT. MULIA NAGA LESTARI</h4>
+                <p class="text-xs text-slate-500">Mitra Perusahaan / Korporasi</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 5: KONTAK ==================== -->
+    <section id="page-kontak" class="page-section">
+      <div class="max-w-5xl mx-auto px-4 py-14">
+        <div class="text-center mb-10">
+          <h1 class="text-3xl font-bold text-slate-900 mb-3">Hubungi Bina Nusantara Cipta</h1>
+          <p class="text-slate-600">Isi detail kebutuhan proyek Anda di bawah ini untuk langsung terhubung dengan kami via WhatsApp.</p>
+        </div>
+
+        <div class="grid md:grid-cols-5 gap-8 bg-white p-6 md:p-10 rounded-2xl shadow-sm border border-slate-200">
+          <!-- Info Kontak -->
+          <div class="md:col-span-2 space-y-6 border-b md:border-b-0 md:border-r border-slate-200 pb-6 md:pb-0 md:pr-6">
+            <div>
+              <h3 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1">Perusahaan</h3>
+              <p class="font-bold text-slate-800 text-lg">Bina Nusantara Cipta</p>
+              <p class="text-sm text-slate-600">Konstruksi & Perencanaan</p>
+            </div>
+            <div>
+              <h3 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1">WhatsApp / Telepon</h3>
+              <a href="https://wa.me/628158923439" target="_blank" class="text-sm font-semibold text-amber-600 hover:underline">
+                0815-8923-439 (Klik untuk Chat)
+              </a>
+            </div>
+            <div>
+              <h3 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1">Email</h3>
+              <a href="mailto:binuscipta@gmail.com" class="text-sm font-medium text-slate-800 hover:text-amber-600">
+                binuscipta@gmail.com
+              </a>
+            </div>
+            <div>
+              <h3 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1">Alamat Kantor</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Jalan Cijambe 18, Ruko Nomor 6,<br />
+                Ujung Berung, Kota Bandung
+              </p>
+            </div>
+          </div>
+
+          <!-- Form ke WhatsApp -->
+          <form onsubmit="kirimKeWhatsApp(event)" class="md:col-span-3 space-y-4">
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-1">Nama / Nama Perusahaan</label>
+              <input type="text" id="wa-nama" required placeholder="Contoh: Budi / PT Maju Plastik" class="w-full px-4 py-2.5 border border-slate-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:outline-none text-sm" />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-1">Kategori Pekerjaan</label>
+              <select id="wa-kategori" class="w-full px-4 py-2.5 border border-slate-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:outline-none text-sm">
+                <option value="Platform Mesin Baja WF (Silo/Feeder/Mixer)">Platform Mesin Baja WF (Silo/Feeder/Mixer)</option>
+                <option value="Kanopi Gudang / Pabrik">Kanopi Gudang / Pabrik</option>
+                <option value="Renovasi / Interior Pabrik & Kantor">Renovasi / Interior Pabrik & Kantor</option>
+                <option value="Rumah Tinggal / Cluster / Apartemen">Rumah Tinggal / Cluster / Apartemen</option>
+                <option value="Interior Komersial / Mall">Interior Komersial / Mall</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-1">Detail Kebutuhan & Lokasi</label>
+              <textarea id="wa-pesan" rows="4" required placeholder="Ceritakan singkat rencana pekerjaan dan lokasi proyek..." class="w-full px-4 py-2.5 border border-slate-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:outline-none text-sm"></textarea>
+            </div>
+            <button type="submit" class="w-full bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold py-3 rounded-lg transition">
+              Kirim Pesan via WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- TOMBOL WHATSAPP MENGAMBANG -->
+  <a href="https://wa.me/628158923439" target="_blank" title="Chat WhatsApp Bina Nusantara Cipta" class="fixed bottom-5 right-5 z-50 bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-3 rounded-full shadow-lg flex items-center gap-2 text-sm font-semibold transition transform hover:scale-105">
+    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.438-.516.078-1.188.141-1.922-.094-.453-.141-1.031-.344-1.766-.656-3.078-1.328-5.094-4.453-5.25-4.656-.156-.203-1.25-1.672-1.25-3.188s.797-2.266 1.078-2.578c.281-.313.609-.391.813-.391.203 0 .406.016.578.016.188 0 .438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.141.328-.297.5-.156.172-.328.391-.469.516-.156.156-.313.328-.141.641.172.313.766 1.266 1.656 2.047 1.141 1.016 2.109 1.328 2.422 1.484.313.156.484.125.672-.078.188-.203.781-.906.984-1.219.203-.313.406-.266.688-.156.281.109 1.781.844 2.094.984.313.156.516.234.594.359.078.125.078.734-.172 1.438z"/></svg>
+    <span class="hidden sm:inline">WhatsApp Kami</span>
+  </a>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-900 text-slate-400 py-10 px-4 text-sm border-t border-slate-800">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6 items-center text-center md:text-left">
+      <div>
+        <p class="font-bold text-white text-base mb-1">BINA NUSANTARA CIPTA</p>
+        <p class="text-xs text-slate-400">Konstruksi Baja WF • Kanopi Gudang & Pabrik • Renovasi & Interior</p>
+      </div>
+      <div class="text-xs space-y-1">
+        <p class="text-slate-300 font-medium">Jalan Cijambe 18, Ruko Nomor 6, Ujung Berung, Kota Bandung</p>
+        <p>WhatsApp: 0815-8923-439 | Email: binuscipta@gmail.com</p>
+      </div>
+      <div class="md:text-right text-xs text-slate-500">
+        &copy; 2026 Bina Nusantara Cipta. Hak Cipta Dilindungi.
+      </div>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT NAVIGASI, FILTER GALERI & WHATSAPP -->
+  <script>
+    function showPage(pageId) {
+      document.querySelectorAll('.page-section').forEach(section => {
+        section.classList.remove('active');
+      });
+      document.getElementById('page-' + pageId).classList.add('active');
+
+      // Update warna menu aktif di desktop
+      document.querySelectorAll('.nav-link').forEach(link => {
+        if (link.getAttribute('data-page') === pageId) {
+          link.classList.remove('text-slate-200');
+          link.classList.add('text-amber-400');
+        } else {
+          link.classList.remove('text-amber-400');
+          link.classList.add('text-slate-200');
+        }
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('hidden');
+    }
+
+    function filterGallery(category, btnElement) {
+      // Ubah warna tombol filter aktif
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.classList.remove('bg-slate-900', 'text-white');
+        btn.classList.add('bg-slate-200', 'text-slate-700');
+      });
+      btnElement.classList.remove('bg-slate-200', 'text-slate-700');
+      btnElement.classList.add('bg-slate-900', 'text-white');
+
+      // Tampilkan atau sembunyikan kartu proyek
+      document.querySelectorAll('.gallery-item').forEach(item => {
+        if (category === 'all' || item.getAttribute('data-category') === category) {
+          item.style.display = 'block';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+
+    function kirimKeWhatsApp(e) {
+      e.preventDefault();
+      const nomorWA = "628158923439";
+      const nama = document.getElementById('wa-nama').value;
+      const kategori = document.getElementById('wa-kategori').value;
+      const pesan = document.getElementById('wa-pesan').value;
+
+      const teks = `Halo Bina Nusantara Cipta,%0A%0ASaya *${nama}* ingin berkonsultasi mengenai proyek:%0A*Kategori:* ${kategori}%0A*Detail:* ${pesan}`;
+      window.open(`https://wa.me/${nomorWA}?text=${teks}`, '_blank');
+    }
+  </script>
+</body>
+</html>
